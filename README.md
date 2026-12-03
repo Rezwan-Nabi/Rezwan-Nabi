@@ -2,7 +2,7 @@
   <img src="github-banner.png" width="100%" alt="Rezwan Nabi Developer Banner">
 </p>
 
-<h2 align="center">Hi there, I'm <a>Md Rezwan Nabi</a> 👋</h2>
+<h2 align="center">Hi, I'm <a>Md Rezwan Nabi</a> 👋</h2>
 
 <p align="center">
   <em>Front-End focused Software Developer crafting clean, interactive, and user-friendly web experiences.</em>
